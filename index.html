@@ -43,7 +43,7 @@ h1 span{display:block;white-space:nowrap;line-height:.99;will-change:transform,o
 <body><main id="stage"><canvas id="world"></canvas><div id="plate"></div><div id="road"><div class="hood" id="dash"></div><div class="hood" id="roof"></div></div>
 <div class="wash"></div><div id="mist"></div><div class="shade"></div><div id="grain"></div>
 <h1><span id="first">Cynthia’s</span> <span id="second">Portfolio</span></h1>
-<button type="button" id="control" aria-label="跳过片头"><svg viewBox="0 0 24 24" class="skip"><path d="M6 5L16 12L6 19Z M18 5V19"/></svg><svg class="repeat" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1.5 7M4 4v6h6"/></svg></button><div class="timeline"></div><a id="enter" href="https://cynthia-cheng-portfolio.hushed-snow-0416.chatgpt.site/menu#0">进入目录　⟶</a></main>
+<button type="button" id="control" aria-label="跳过片头"><svg viewBox="0 0 24 24" class="skip"><path d="M6 5L16 12L6 19Z M18 5V19"/></svg><svg class="repeat" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1.5 7M4 4v6h6"/></svg></button><div class="timeline"></div><a id="enter" href="menu.html#0">进入目录　⟶</a></main>
 <style>#enter{position:absolute;left:50%;bottom:max(21px,env(safe-area-inset-bottom));transform:translateX(-50%);font:600 15px/40px "Songti SC",serif;letter-spacing:.15em;padding:0 21px;color:#653d3e;background:#fff8eedb;border:1px solid #fff6e7d4;text-decoration:none;border-radius:24px;opacity:0;visibility:hidden;transition:opacity .5s,background .3s}.ended #enter{opacity:1;visibility:visible}#enter:hover{background:#fff5ed}</style>
 <!-- The MIT License
 
@@ -4104,7 +4104,7 @@ addEventListener('keydown',e=>{if(e.key==='Enter'&&document.activeElement===docu
 let next
 function settle(){
  clearTimeout(next)
- if(scene.classList.contains('ended'))next=setTimeout(()=>location.replace('https://cynthia-cheng-portfolio.hushed-snow-0416.chatgpt.site/menu#0'),850)
+ if(scene.classList.contains('ended'))next=setTimeout(()=>location.replace('menu.html#0'),850)
 }
 new MutationObserver(settle).observe(scene,{attributes:true,attributeFilter:['class']})
 settle()
